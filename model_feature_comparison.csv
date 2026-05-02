@@ -1,0 +1,145 @@
+Feature Strategy,Model,Accuracy,Precision,Recall,F1-Score,Confusion Matrix,Classification Report
+All Features,Logistic Regression,0.8038379530916845,0.6484848484848484,0.5721925133689839,0.6079545454545454,"[[917, 116], [160, 214]]","              precision    recall  f1-score   support
+
+    No Churn       0.85      0.89      0.87      1033
+       Churn       0.65      0.57      0.61       374
+
+    accuracy                           0.80      1407
+   macro avg       0.75      0.73      0.74      1407
+weighted avg       0.80      0.80      0.80      1407
+"
+RF Top 15 Features,Logistic Regression,0.8024164889836531,0.647239263803681,0.5641711229946524,0.6028571428571429,"[[918, 115], [163, 211]]","              precision    recall  f1-score   support
+
+    No Churn       0.85      0.89      0.87      1033
+       Churn       0.65      0.56      0.60       374
+
+    accuracy                           0.80      1407
+   macro avg       0.75      0.73      0.74      1407
+weighted avg       0.80      0.80      0.80      1407
+"
+RF Top 10 Features,Logistic Regression,0.7967306325515281,0.6341463414634146,0.5561497326203209,0.5925925925925926,"[[913, 120], [166, 208]]","              precision    recall  f1-score   support
+
+    No Churn       0.85      0.88      0.86      1033
+       Churn       0.63      0.56      0.59       374
+
+    accuracy                           0.80      1407
+   macro avg       0.74      0.72      0.73      1407
+weighted avg       0.79      0.80      0.79      1407
+"
+RF Top 15 Features,Gradient Boosting,0.7981520966595593,0.6424050632911392,0.5427807486631016,0.5884057971014492,"[[920, 113], [171, 203]]","              precision    recall  f1-score   support
+
+    No Churn       0.84      0.89      0.87      1033
+       Churn       0.64      0.54      0.59       374
+
+    accuracy                           0.80      1407
+   macro avg       0.74      0.72      0.73      1407
+weighted avg       0.79      0.80      0.79      1407
+"
+SelectKBest Top 15,Logistic Regression,0.7967306325515281,0.6375,0.5454545454545454,0.5878962536023055,"[[917, 116], [170, 204]]","              precision    recall  f1-score   support
+
+    No Churn       0.84      0.89      0.87      1033
+       Churn       0.64      0.55      0.59       374
+
+    accuracy                           0.80      1407
+   macro avg       0.74      0.72      0.73      1407
+weighted avg       0.79      0.80      0.79      1407
+"
+All Features,Gradient Boosting,0.7960199004975125,0.6407766990291263,0.5294117647058824,0.5797950219619327,"[[922, 111], [176, 198]]","              precision    recall  f1-score   support
+
+    No Churn       0.84      0.89      0.87      1033
+       Churn       0.64      0.53      0.58       374
+
+    accuracy                           0.80      1407
+   macro avg       0.74      0.71      0.72      1407
+weighted avg       0.79      0.80      0.79      1407
+"
+SelectKBest Top 15,Gradient Boosting,0.7917555081734187,0.6277602523659306,0.5320855614973262,0.5759768451519537,"[[915, 118], [175, 199]]","              precision    recall  f1-score   support
+
+    No Churn       0.84      0.89      0.86      1033
+       Churn       0.63      0.53      0.58       374
+
+    accuracy                           0.79      1407
+   macro avg       0.73      0.71      0.72      1407
+weighted avg       0.78      0.79      0.79      1407
+"
+RF Top 10 Features,Gradient Boosting,0.7903340440653873,0.627831715210356,0.5187165775401069,0.568081991215227,"[[918, 115], [180, 194]]","              precision    recall  f1-score   support
+
+    No Churn       0.84      0.89      0.86      1033
+       Churn       0.63      0.52      0.57       374
+
+    accuracy                           0.79      1407
+   macro avg       0.73      0.70      0.71      1407
+weighted avg       0.78      0.79      0.78      1407
+"
+All Features,Random Forest,0.7896233120113717,0.6344827586206897,0.4919786096256685,0.5542168674698795,"[[927, 106], [190, 184]]","              precision    recall  f1-score   support
+
+    No Churn       0.83      0.90      0.86      1033
+       Churn       0.63      0.49      0.55       374
+
+    accuracy                           0.79      1407
+   macro avg       0.73      0.69      0.71      1407
+weighted avg       0.78      0.79      0.78      1407
+"
+RF Top 10 Features,Random Forest,0.7746979388770433,0.5899053627760252,0.5,0.5412445730824892,"[[903, 130], [187, 187]]","              precision    recall  f1-score   support
+
+    No Churn       0.83      0.87      0.85      1033
+       Churn       0.59      0.50      0.54       374
+
+    accuracy                           0.77      1407
+   macro avg       0.71      0.69      0.70      1407
+weighted avg       0.77      0.77      0.77      1407
+"
+RF Top 15 Features,Random Forest,0.7768301350390903,0.5974025974025974,0.4919786096256685,0.5395894428152492,"[[909, 124], [190, 184]]","              precision    recall  f1-score   support
+
+    No Churn       0.83      0.88      0.85      1033
+       Churn       0.60      0.49      0.54       374
+
+    accuracy                           0.78      1407
+   macro avg       0.71      0.69      0.70      1407
+weighted avg       0.77      0.78      0.77      1407
+"
+SelectKBest Top 15,Random Forest,0.7484008528784648,0.5273224043715847,0.516042780748663,0.5216216216216216,"[[860, 173], [181, 193]]","              precision    recall  f1-score   support
+
+    No Churn       0.83      0.83      0.83      1033
+       Churn       0.53      0.52      0.52       374
+
+    accuracy                           0.75      1407
+   macro avg       0.68      0.67      0.68      1407
+weighted avg       0.75      0.75      0.75      1407
+"
+All Features,Decision Tree,0.7306325515280739,0.493368700265252,0.49732620320855614,0.49533954727030627,"[[842, 191], [188, 186]]","              precision    recall  f1-score   support
+
+    No Churn       0.82      0.82      0.82      1033
+       Churn       0.49      0.50      0.50       374
+
+    accuracy                           0.73      1407
+   macro avg       0.66      0.66      0.66      1407
+weighted avg       0.73      0.73      0.73      1407
+"
+SelectKBest Top 15,Decision Tree,0.7327647476901208,0.4972677595628415,0.48663101604278075,0.4918918918918919,"[[849, 184], [192, 182]]","              precision    recall  f1-score   support
+
+    No Churn       0.82      0.82      0.82      1033
+       Churn       0.50      0.49      0.49       374
+
+    accuracy                           0.73      1407
+   macro avg       0.66      0.65      0.66      1407
+weighted avg       0.73      0.73      0.73      1407
+"
+RF Top 15 Features,Decision Tree,0.7100213219616205,0.4564102564102564,0.47593582887700536,0.46596858638743455,"[[821, 212], [196, 178]]","              precision    recall  f1-score   support
+
+    No Churn       0.81      0.79      0.80      1033
+       Churn       0.46      0.48      0.47       374
+
+    accuracy                           0.71      1407
+   macro avg       0.63      0.64      0.63      1407
+weighted avg       0.71      0.71      0.71      1407
+"
+RF Top 10 Features,Decision Tree,0.6993603411513859,0.43765903307888043,0.45989304812834225,0.4485006518904824,"[[812, 221], [202, 172]]","              precision    recall  f1-score   support
+
+    No Churn       0.80      0.79      0.79      1033
+       Churn       0.44      0.46      0.45       374
+
+    accuracy                           0.70      1407
+   macro avg       0.62      0.62      0.62      1407
+weighted avg       0.70      0.70      0.70      1407
+"

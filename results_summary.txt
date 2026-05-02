@@ -1,0 +1,68 @@
+Telco Customer Churn Prediction - Updated Results Summary
+
+Dataset Overview
+- Rows analyzed: 7,032
+- Raw features used before preprocessing: 19
+- Overall churn rate: 26.6%
+- Train/test split: 80% training, 20% testing, stratified, random_state=42
+
+Why F1-Score Matters
+- Churn prediction needs a balance between precision and recall.
+- Recall matters because missed churners are customers the business may fail to retain.
+- Precision matters because retention campaigns cost time and money.
+- F1-score balances both, so the best model is selected by F1-score instead of accuracy alone.
+
+Best Model
+- Model: Logistic Regression
+- Feature strategy: All Features
+- Accuracy: 0.8038
+- Precision: 0.6485
+- Recall: 0.5722
+- F1-score: 0.6080
+- Selected transformed features: 45
+
+Model and Feature Strategy Comparison
+  Feature Strategy               Model  Accuracy  Precision  Recall  F1-Score
+      All Features Logistic Regression    0.8038     0.6485  0.5722    0.6080
+RF Top 15 Features Logistic Regression    0.8024     0.6472  0.5642    0.6029
+RF Top 10 Features Logistic Regression    0.7967     0.6341  0.5561    0.5926
+RF Top 15 Features   Gradient Boosting    0.7982     0.6424  0.5428    0.5884
+SelectKBest Top 15 Logistic Regression    0.7967     0.6375  0.5455    0.5879
+      All Features   Gradient Boosting    0.7960     0.6408  0.5294    0.5798
+SelectKBest Top 15   Gradient Boosting    0.7918     0.6278  0.5321    0.5760
+RF Top 10 Features   Gradient Boosting    0.7903     0.6278  0.5187    0.5681
+      All Features       Random Forest    0.7896     0.6345  0.4920    0.5542
+RF Top 10 Features       Random Forest    0.7747     0.5899  0.5000    0.5412
+RF Top 15 Features       Random Forest    0.7768     0.5974  0.4920    0.5396
+SelectKBest Top 15       Random Forest    0.7484     0.5273  0.5160    0.5216
+      All Features       Decision Tree    0.7306     0.4934  0.4973    0.4953
+SelectKBest Top 15       Decision Tree    0.7328     0.4973  0.4866    0.4919
+RF Top 15 Features       Decision Tree    0.7100     0.4564  0.4759    0.4660
+RF Top 10 Features       Decision Tree    0.6994     0.4377  0.4599    0.4485
+
+Top Features for Best Model
+                         Feature  Absolute Coefficient
+                     num__tenure                1.3523
+          cat__Contract_Two year                0.7790
+               num__TotalCharges                0.6440
+        cat__InternetService_DSL                0.6161
+    cat__Contract_Month-to-month                0.6138
+cat__InternetService_Fiber optic                0.5902
+             num__MonthlyCharges                0.5410
+        cat__PaperlessBilling_No                0.3004
+           cat__MultipleLines_No                0.2935
+         cat__InternetService_No                0.2837
+
+Saved Files
+- model_feature_comparison.csv
+- best_churn_model.pkl
+- best_features.txt
+- figures/model_comparison_chart.png
+- figures/feature_importance_chart.png
+- figures/best_model_confusion_matrix.png
+- figures/churn_distribution.png
+
+Presentation Notes
+- The project compares all features, Random Forest top-10 features, Random Forest top-15 features, and SelectKBest top-15 features.
+- Each feature strategy is tested with Logistic Regression, Decision Tree, Random Forest, and Gradient Boosting.
+- The saved best_churn_model.pkl file is a complete pipeline, so raw new customer rows can be passed directly into it.
